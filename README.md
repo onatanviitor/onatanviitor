@@ -1,8 +1,8 @@
 System.out.println("Welcome to my github!😆")
 
 - 👋 Olá Seja Bem Vindo! Eu sou Natan Vitor
-- 🐞 Em transição de carreira para QA
-- 🖥️  Estudante de Engenharia de Software (5/7)
+- 🐞 Em transição de carreira para TI
+- 🖥️  Estudante de Análise e Desenvolvimento de Sistemas
 
 
 
